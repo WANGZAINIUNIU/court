@@ -202,3 +202,5 @@ All notable changes to this project will be documented in this file. See [standa
 - new contracts, charts, and theming ([8426251](https://github.com/kleros/court/commit/8426251))
 - start interfacing with contracts and web3 ([ae9b2e2](https://github.com/kleros/court/commit/ae9b2e2))
 - validate policies ([71c0445](https://github.com/kleros/court/commit/71c0445))
+
+<!-- Auto-update: 2025-10-09T20:51:27.377336 -->
