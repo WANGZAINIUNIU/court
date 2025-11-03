@@ -10829,10 +10829,17 @@ jake@^10.8.5:
     filelist "^1.0.4"
     minimatch "^3.1.2"
 
-javascript-time-ago@^1.0.32, javascript-time-ago@^1.0.34:
+javascript-time-ago@^1.0.34:
   version "1.0.35"
   resolved "https://registry.npmjs.org/javascript-time-ago/-/javascript-time-ago-1.0.35.tgz"
   integrity sha512-iXkW8Q39iHJMLKqhEQw+So3PC6lZpd+ldedtqWL/lXW+pjn50eJm5R8boPgMmT0FGwSAtnhuPc/l8aGSRxiBDQ==
+
+javascript-time-ago@^2.5.12:
+  version "2.5.12"
+  resolved "https://registry.yarnpkg.com/javascript-time-ago/-/javascript-time-ago-2.5.12.tgz#b789f5c84b0518b38700722627c404a09299c5f9"
+  integrity sha512-s8PPq2HQ3HIbSU0SjhNvTitf5VoXbQWof9q6k3gIX7F2il0ptjD5lONTDccpuKt/2U7RjbCp/TCHPK7eDwO7zQ==
+  dependencies:
+    relative-time-format "^1.1.7"
 
 jest-changed-files@^23.4.2:
   version "23.4.2"
@@ -15795,6 +15802,11 @@ relateurl@0.2.x:
   version "0.2.7"
   resolved "https://registry.npmjs.org/relateurl/-/relateurl-0.2.7.tgz"
   integrity sha1-VNvzd+UUQKypCkzSdGANP/LYiKk=
+
+relative-time-format@^1.1.7:
+  version "1.1.11"
+  resolved "https://registry.yarnpkg.com/relative-time-format/-/relative-time-format-1.1.11.tgz#b193d5192434e7c1c6a53e362f811c68a4f18c45"
+  integrity sha512-TH+oV/w77hjaB9xCzoFYJ/Icmr/12+02IAoCI/YGS2UBTbjCbBjHGEBxGnVy4EJvOR1qadGzyFRI6hGaJJG93Q==
 
 remark-parse@^5.0.0:
   version "5.0.0"
